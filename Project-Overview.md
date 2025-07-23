@@ -1,12 +1,10 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+In this project, I implement a smart fingerprint door lock system go along with key password.
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+This project is build on Yocto
 
 # Hardware Platform
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
