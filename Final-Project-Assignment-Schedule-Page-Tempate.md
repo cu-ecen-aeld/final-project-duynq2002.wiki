@@ -17,9 +17,8 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Duy              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:       | Duy              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Duy              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :red_circle:       | Duy              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :red_circle:       | Duy              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :red_circle:       | Duy              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 1     | :heavy_plus_sign:  | Duy              | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/2) |
+| Sprint 1     | :heavy_plus_sign:  | Duy              | [Implement code for devices in project](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/1) |
+| Sprint 2     | :x:                | Duy              | [Password feature implementation](hhttps://github.com/cu-ecen-aeld/final-project-duynq2002/issues/3) |
+| Sprint 2     | :x:                | Duy              | [Verifying fingerprint feature implementation](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/4) |
+| Sprint 3     | :x:                | Duy              | [Complete the door lock system](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/5) |
