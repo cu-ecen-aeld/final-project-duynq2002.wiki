@@ -1,25 +1,21 @@
 # Overview
 
-This page provide's an overview of my contribution to the Final Project
+This page provide's provide video demo and lesson learned that I summarized during the project.
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
-
+* Setup of hardware and intro software
+* Show how the door lock system work
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Challenge 1: handle signal on fingerprint module
+* Challenge 2: handle issues on UART
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* Lesson 1: TBD
+* Lesson 2: TBD
 
 
