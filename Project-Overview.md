@@ -2,11 +2,11 @@
 # Overview
 In this project, I implement a smart fingerprint door lock system go along with key password.
 
-##Motivation 
+## Motivation 
 * Experiance how the door lock system is implemented on Linux environment.
 * Practice what I learnt in this course so far.
 
-##The design of system:
+## The design of system:
 https://github.com/cu-ecen-aeld/final-project-duynq2002/blob/main/Design/Fingerprint%20door%20lock%20system%20design.png
 
 # Target Build System
