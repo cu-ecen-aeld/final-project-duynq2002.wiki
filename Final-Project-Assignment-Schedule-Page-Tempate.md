@@ -19,6 +19,6 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Duy              | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/2) |
 | Sprint 1     | :heavy_plus_sign:  | Duy              | [Implement code for devices in project](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/1) |
-| Sprint 2     | :x:                | Duy              | [Password feature implementation](hhttps://github.com/cu-ecen-aeld/final-project-duynq2002/issues/3) |
+| Sprint 2     | :x:                | Duy              | [Password feature implementation](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/3) |
 | Sprint 2     | :x:                | Duy              | [Verifying fingerprint feature implementation](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/4) |
 | Sprint 3     | :x:                | Duy              | [Complete the door lock system](https://github.com/cu-ecen-aeld/final-project-duynq2002/issues/5) |
